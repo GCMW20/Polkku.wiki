@@ -4,7 +4,8 @@
 
 ### We are trying to make these series of processes available to the app, Polkku.
 
-### We use android studio tool to make Polkku.
+### We use Android Studio tool to make Polkku.
+
 
 ### Features detail
 
