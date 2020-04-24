@@ -1,3 +1,7 @@
+# Project name "Polkku"
+
+
+
 ### We're trying to make an app possible to decorate photos in Polaroid frames.
 
 ### People nowadays enjoying taking Polaroid photos and decorate them by hand.
