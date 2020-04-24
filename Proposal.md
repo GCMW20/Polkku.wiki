@@ -1,17 +1,14 @@
-# Project name "Polkku"
+# Project name  "Polkku" 
 
 
-
-### We're trying to make an app possible to decorate photos in Polaroid frames.
-
-### People nowadays enjoying taking Polaroid photos and decorate them by hand.
-
-### We are trying to make these series of processes available to the app, Polkku.
-
-### We use Android Studio tool to make Polkku.
+## Description
+* We're trying to make an app possible to decorate photos in Polaroid frames.
+* We are trying to make these series of processes available to the app, Polkku.
+* We use Android Studio tool to make Polkku.
+ 
 
 
-### Features detail
+## Features detail
 
 - Camera : filter, pixel adjustment, mode(front, rear)
 
@@ -23,6 +20,6 @@
 
 - Download
 
-### Technologies
+## Technologies
 
 - Camera, Touch
